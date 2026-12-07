@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: #15171c;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        input, button {
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        button {
+            cursor: pointer;
+        }
+        #response {
+            color: #9ae6b4;
+            margin: 25px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Personal AI</h1>
+    <p>Website connectivity test</p>
+
+    <input id="message" placeholder="Type a message">
+    <button onclick="send()">Send</button>
+
+    <p id="response"></p>
+
+    <script>
+        function send() {
+            document.getElementById("response").textContent =
+                "Success! The website is working.";
+        }
+    </script>
+</body>
+</html>
